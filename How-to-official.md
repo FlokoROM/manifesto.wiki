@@ -35,6 +35,17 @@
 ## OK, How to make OFFICIAL build?
 
 * please PM me about your xda's thread, device repo or local_manifests link.
-    * if it is ok, you can set `export FLOKO_BUILD_TYPE=OFFICIAL`.
+
+services | username
+---|---
+Discord | hota#4982
+Keybase | [hota](https://keybase.io/hota)
+Fediverse | [@hota@mstdn.maud.io](https://mstdn.maud.io/@hota)
+Twitter | [lindwurm](https://twitter.com/lindwurm) (DM is open)
+Telegram | hotatech
+xda | [1indwurm](https://forum.xda-developers.com/member.php?u=6024671)
+Email | admin@maud.io
+
+* if it is ok, you can set `export FLOKO_BUILD_TYPE=OFFICIAL`.
     * there is no additional feature between OFFICIAL and UNOFFICIAL
 * We have no buildbot, download portal, and OTA server.
