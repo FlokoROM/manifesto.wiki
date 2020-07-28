@@ -11,7 +11,7 @@
 * Maintainers **must not** spoof other device's fingerprint in build.prop.
     * of course user can modding this, but maintainer must not do dirty hack...
 * Maintainers **should** publish new build at least once a month, include security patch levels update.
-* Maintainers **can** use SourceForge to host official build
+* Maintainers **can** use [SourceForge](https://sourceforge.net/projects/flokorom/files/) to host OFFICIAL build
     * send me your SourceForge username if you want
 * Maintainers (who use SourceForge file releases) **should** know how to use SFTP/SSH/rsync to upload.
 
