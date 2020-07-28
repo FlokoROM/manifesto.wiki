@@ -51,5 +51,5 @@ Email | admin@maud.io
 
 * if it is ok, you can set `export FLOKO_BUILD_TYPE=OFFICIAL`.
     * ~~there is no additional feature between OFFICIAL and UNOFFICIAL~~
-    * OFFICIAL can include Updater for OTA
-* We have no buildbot, download portal, and OTA server.
+    * [OFFICIAL can include Updater for OTA](https://github.com/FlokoROM/vendor_floko/commit/9aea627c2105636e755f4c0ba2e4616fefd57908).
+* We have no buildbot and download portal, sorry.
