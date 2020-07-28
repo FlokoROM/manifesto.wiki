@@ -50,5 +50,6 @@ xda | [@1indwurm](https://forum.xda-developers.com/member.php?u=6024671)
 Email | admin@maud.io
 
 * if it is ok, you can set `export FLOKO_BUILD_TYPE=OFFICIAL`.
-    * there is no additional feature between OFFICIAL and UNOFFICIAL
+    * ~~there is no additional feature between OFFICIAL and UNOFFICIAL~~
+    * OFFICIAL can include Updater for OTA
 * We have no buildbot, download portal, and OTA server.
