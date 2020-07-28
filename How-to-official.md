@@ -11,6 +11,9 @@
 * Maintainers **must not** spoof other device's fingerprint in build.prop.
     * of course user can modding this, but maintainer must not do dirty hack...
 * Maintainers **should** publish new build at least once a month, include security patch levels update.
+* Maintainers **can** use SourceForge to host official build
+    * send me your SourceForge username if you want
+* Maintainers (who use SourceForge file releases) **should** know how to use SFTP/SSH/rsync to upload.
 
 ### Device
 
@@ -34,16 +37,16 @@
 
 ## OK, How to make OFFICIAL build?
 
-* please PM me about your xda's thread, device repo or local_manifests link.
+* please PM me about your xda's thread, device repo or local_manifests link, and SourceForge username if you want.
 
 services | username
 ---|---
 Discord | hota#4982
-Keybase | [hota](https://keybase.io/hota)
+Keybase | [@hota](https://keybase.io/hota)
 Fediverse | [@hota@mstdn.maud.io](https://mstdn.maud.io/@hota)
-Twitter | [lindwurm](https://twitter.com/lindwurm) (DM is open)
-Telegram | hotatech
-xda | [1indwurm](https://forum.xda-developers.com/member.php?u=6024671)
+Telegram | [@hotatech](https://t.me/hotatech)
+Twitter | [@lindwurm](https://twitter.com/lindwurm) (DM is open)
+xda | [@1indwurm](https://forum.xda-developers.com/member.php?u=6024671)
 Email | admin@maud.io
 
 * if it is ok, you can set `export FLOKO_BUILD_TYPE=OFFICIAL`.
