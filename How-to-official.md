@@ -1,3 +1,5 @@
+> note: v4 won't provide OFFICIAL build.
+
 ## Prerequisites for device maintaining as "OFFICIAL"
 
 ### Maintainer
